@@ -1,0 +1,36 @@
+{
+  "parameters": {
+    "api_base_url": "https://api.cerebras.ai",
+    "description": "Inkling 2 Small language model",
+    "details": {
+      "context_length": 1048576,
+      "litellm_provider": "nvidia_nim",
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 131072,
+      "metadata_sources": {
+        "context_length": "openrouter"
+      },
+      "mode": "chat",
+      "object": "model",
+      "owned_by": "Cerebras",
+      "parameter_count": null
+    },
+    "display_name": "Inkling 2 Small",
+    "env_api_key_name": "CEREBRAS_API_KEY",
+    "list_price": {
+      "description": "Free (BYOK)",
+      "price": "0",
+      "type": "constant"
+    },
+    "offering_name": "inkling-2-small",
+    "payout_price": {
+      "description": "Free (BYOK)",
+      "price": "0",
+      "type": "constant"
+    },
+    "pricing_note": null,
+    "provider_display_name": "Cerebras",
+    "service_type": "llm",
+    "status": "ready"
+  }
+}
